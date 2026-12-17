@@ -11,10 +11,6 @@
 <a href="https://koifishy.atabook.org/">αtαbook</a>ㅤ┄ㅤ<a href="https://pronouns.cc/@koixzuu">prns.cc</a>ㅤ┄ㅤ<a href="https://guns.lol/koiziuhana">gunz.lol</a>
 </sub>
 </p>
-
-<p align="center">
-  ㅤ
-  </p>
   
 <p align="center">
 <img src="https://64.media.tumblr.com/dab780cee17b0945ead9d071ab2f26d7/5eb92e73ae59d5a6-78/s2048x3072/91b6fa100ffe92fb20cd0693e7fe56be83dc0533.gifv" width=300 >
