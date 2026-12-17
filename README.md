@@ -17,5 +17,5 @@
 </p>
 
 <p align="center">
-<img src="https://github.com/bodyarchive/bodyarchive/blob/7b962504428d5eedc582b0cd422875404ab77074/Screenshot%202026-12-17%20173244.png" width=200> <br> <Sub> Pls tell mob to make catboy harley sawyer canon Ty </Sub>
+<img src="https://github.com/bodyarchive/bodyarchive/blob/7b962504428d5eedc582b0cd422875404ab77074/Screenshot%202026-12-17%20173244.png" width=200> <br> <Sub> Pls tell mob to make catboy harley sawyer canon Ty <br> (all art by BKBK_0000 on twitter) </Sub>
 </p>
