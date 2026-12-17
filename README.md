@@ -1,9 +1,9 @@
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=bodyarchive&color=000002&style=flat-square&label=customers"width=80>
+<img src="https://komarev.com/ghpvc/?username=bodyarchive&color=FBE3E3&style=flat-square&label=customers"width=90>
 </p>
 
 <p align="center">
-<img src="https://i.pinimg.com/736x/4e/7b/4e/4e7b4e4ba89ee207a0e5ccd28268e44a.jpg" width=400>
+<img src="https://i.pinimg.com/736x/61/23/ab/6123ab80dcc0651273b86c25b2d781fe.jpg" width=380> <br> <sub> i like waiter </sub>
 <p align="center">
 
 <p align="center">
@@ -17,5 +17,5 @@
 </p>
 
 <p align="center">
-<img src="https://github.com/bodyarchive/bodyarchive/blob/7b962504428d5eedc582b0cd422875404ab77074/Screenshot%202026-12-17%20173244.png" width=200> <br> Pls tell mob to make catboy harley sawyer canon Ty
+<img src="https://github.com/bodyarchive/bodyarchive/blob/7b962504428d5eedc582b0cd422875404ab77074/Screenshot%202026-12-17%20173244.png" width=200> <br> <Sub> Pls tell mob to make catboy harley sawyer canon Ty </Sub>
 </p>
