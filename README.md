@@ -21,5 +21,5 @@
 </p>
 
 <p align="center">
-<img src="https://github.com/bodyarchive/bodyarchive/blob/7b962504428d5eedc582b0cd422875404ab77074/Screenshot%202026-12-17%20173244.png" width=200> <br> <Sub> ${\color{#FFFFFF}\text{Pls tell mob to mαke cαtboy hαrley sawyer cαnon Ty}}$ <br> ${\color{#EDEDED}\text{(αll αrt by BKBK__0000 on twitter)}}$ </Sub>
+<img src="https://github.com/bodyarchive/bodyarchive/blob/7b962504428d5eedc582b0cd422875404ab77074/Screenshot%202026-12-17%20173244.png" width=200> <br> <Sub> ${\color{#FFFFFF}\text{Pls tell mob to mαke cαtboy hαrley sawyer cαnon Ty}}$ <br> ${\color{#EDEDED}\text{(αll αrt by BKBK﹏0000 on twitter)}}$ </Sub>
 </p>
