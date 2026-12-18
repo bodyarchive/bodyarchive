@@ -8,7 +8,7 @@
 
 <p align="center">
 <sub>
-<a href="https://koifishy.atabook.org/">αtαbook</a>ㅤ┄ㅤ<a href="https://pronouns.cc/@koixzuu">prns.cc</a>ㅤ┄ㅤ<a href="https://guns.lol/koiziuhana">gunz.lol</a>
+<a href="https://koifishy.atabook.org/">αtαbook</a>ㅤ┄ㅤ<a href="https://pronouns.cc/@koixzuu">prns.cc</a>ㅤ┄ㅤ<a href="https://guns.lol/koisdiner">gunz.lol</a>
 </sub>
 </p>
 
